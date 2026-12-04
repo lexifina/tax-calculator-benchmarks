@@ -1,0 +1,9 @@
+# Pinned versions used for the stored dataset. Each engine runs in its own virtual environment because their own pins conflict;
+# the full lock files are requirements-<engine>.txt. Core (households.py with the CPS set, compare.py, reproduce_check.py, summarize.py):
+pyarrow==26.0.1
+numpy==2.5.5
+# Engines (Python 3.12, except OpenFisca-France: Python 3.11):
+policyengine-us==2.166.0
+taxcalc==6.8.5
+policyengine-uk==2.181.0
+openfisca-france==177.1.6
