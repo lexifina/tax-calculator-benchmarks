@@ -68,7 +68,7 @@ a net refund from refundable state credits.
 
 | Column | Type | Meaning |
 |---|---|---|
-| ours_output | string | the Lexifina model's output line for the household, verbatim (JSON; every output field, including the fields no typed column holds: every tax line with its statute, notes, coverage). Every ours_* figure is taken from it. A US household's line is stored once, in its PolicyEngine-US row (`engine=peus`); in the Tax-Calculator row it is null: join on case_id. In `sample/` the free-text notes are in their published form, with internal build references removed; the digests cover figures only |
+| ours_output | string | the Lexifina model's output line for the household, verbatim (JSON; every output field, including the fields no typed column holds: every tax line with its statute, notes, coverage). Every ours_* figure is taken from it. A US household's line is stored once, in its PolicyEngine-US row (`engine=peus`); in the Tax-Calculator row it is null: join on case_id. In `sample/`, ours_output keeps only numbers, booleans, codes (country, currency, OECD codes, levels, filing status), tax names and rule labels: the free-text fields (notes, statute references, explanations, sources, unsupported-input notes) are removed. The digests cover figures only |
 | eng_json | string | every figure taken from the engine (JSON; variable name to value, rounded to the cent or penny) |
 | ours_error, eng_error | string | error text, or null |
 | has_engine_result | bool | true when the engine returned a result for the household |

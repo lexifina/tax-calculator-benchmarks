@@ -17,7 +17,7 @@ The full case tables are not shipped. They are regenerated with `generator/` and
 | `digests/DIGESTS.tsv` | a canonical sha256 per partition (country × engine × state) of our figures and of the engine's figures |
 | `disagreements/` | every heading comparison that disagrees (inputs, both values, difference, group); `groups.parquet`, one row per group |
 | `summary/summary.parquet` | agreement counts per country, engine, state and heading |
-| `sample/` | a few full case tables, in the layout of the regenerated data |
+| `sample/` | a few case tables, in the layout of the regenerated data (their `ours_output` keeps figures, codes and tax names, without free-text notes) |
 | `MODEL_SOURCE.md` | the model version: executable sha256 and source commit |
 | `DATASET.md`, `SCHEMA.md` | how the cases were made, versions and licences; every column |
 | `MANIFEST.sha256` | sha256 of every file in this folder |
@@ -76,7 +76,7 @@ The digests check figures only:
 - every heading, step and variable of the engine.
 
 Free-text notes and the verbatim output are not covered. The note text of a model built from the published source may differ in wording
-from the published sample without any figure changing.
+between builds without any figure changing.
 
 The digests hash a canonical text form of the figures, not the Parquet bytes, so they do not depend on the pyarrow version. The exact
 serialisation is at the top of `generator/verify.py`.

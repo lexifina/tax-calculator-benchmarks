@@ -118,7 +118,7 @@ The regenerated case tables:
 | `digests/DIGESTS.tsv` | canonical digests of our figures and the engine's figures (no text), per country, engine and state |
 | `disagreements/` | every heading comparison that disagrees, and `groups.parquet` |
 | `summary/summary.parquet` | agreement counts per country, engine, state and heading |
-| `sample/` | a few case tables, in the layout the generator writes (free-text notes in published form) |
+| `sample/` | a few case tables, in the layout the generator writes; in their `ours_output`, only numbers, booleans, codes, tax names and rule labels are kept (free-text notes removed) |
 | `MODEL_SOURCE.md` | model source commit and executable sha256 |
 | `MANIFEST.sha256` | sha256 of every file in this folder |
 
