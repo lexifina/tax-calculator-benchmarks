@@ -1,6 +1,6 @@
 # Model source
 
-The models are built from the public repository **lexifina/lean-tax-models** at commit `c3dff14243b8394e3f524b1dadbb16e6dc6772f4` (snapshot of 4 Dec 2026, 20:52 UTC).
+The models are built from the public repository **lexifina/lean-tax-models** at commit `a04fcea4dfc4bb75a3163717d39324ed394e7a55` (snapshot of 4 Dec 2026, 20:52 UTC).
 
 - The commit holds the frozen models' rules. DO, KH and LV also need the files in `generator/model_overrides/`, applied on top of the commit.
 - Models rebuilt this way give the frozen models' figures exactly; this was checked on 1,000 households each for seven countries (US, NZ, NP, JE, DO, KH, LV) and on every US coverage case.

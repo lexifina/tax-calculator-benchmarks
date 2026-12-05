@@ -2,7 +2,7 @@
 
 The Lexifina tax models used for this dataset are the version frozen on 2026-12-04 at 20:42:06 UTC.
 
-Source: https://github.com/lexifina/lean-tax-models, commit `c3dff14243b8394e3f524b1dadbb16e6dc6772f4` (snapshot of 2026-12-04 20:52
+Source: https://github.com/lexifina/lean-tax-models, commit `a04fcea4dfc4bb75a3163717d39324ed394e7a55` (snapshot of 2026-12-04 20:52
 UTC). The sources of the US, UK and French models at this commit match the frozen sources file for file.
 
 | Country | Lake project in the repository | Executable | sha256 of the frozen build |
