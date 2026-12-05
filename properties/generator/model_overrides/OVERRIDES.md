@@ -1,7 +1,7 @@
-# Model overrides for lean-tax-models a04fcea4
+# Model overrides for lean-tax-models ae90408b
 
 The frozen builds of DO, KH and LV (4 December 2026) were built from source files whose content differs from commit
-a04fcea4dfc4bb75a3163717d39324ed394e7a55 of lexifina/lean-tax-models. Copy each file below over the same path in a checkout
+ae90408bb3facc647a5b2c2bbdad1886c95a8af7 of lexifina/lean-tax-models. Copy each file below over the same path in a checkout
 of that commit to rebuild those three countries; the rebuild gives the frozen figures for every tested household. The files
 are in the repository's published form.
 

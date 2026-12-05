@@ -3,7 +3,7 @@
 # MODEL_SOURCE.md (needs git and elan; each project's lean-toolchain selects the Lean version). CHECKOUT defaults to ./lean-tax-models.
 set -eu
 REPO=https://github.com/lexifina/lean-tax-models
-COMMIT=a04fcea4dfc4bb75a3163717d39324ed394e7a55
+COMMIT=ae90408bb3facc647a5b2c2bbdad1886c95a8af7
 D=${1:-lean-tax-models}
 [ -d "$D/.git" ] || git clone "$REPO" "$D"
 git -C "$D" fetch -q origin "$COMMIT" 2>/dev/null || true
